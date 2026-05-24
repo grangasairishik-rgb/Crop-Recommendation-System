@@ -1,0 +1,78 @@
+field crop type,crop,variety,recommended zone
+CEREAL CROPS,rice,VTL-8,Kerala
+CEREAL CROPS,rice,MO 21(Pratheeksha),Kerala
+CEREAL CROPS,rice,ANNA(R) 4,Tamil Nadu
+CEREAL CROPS,rice,CO(R) 49,Tamil Nadu
+CEREAL CROPS,rice,GAR â€“ 13(IET-20930),Gujarat
+CEREAL CROPS,rice,NAUR-1,Gujarat
+CEREAL CROPS,rice,Ratnagiri-4(RTN 49-1-1-2),Maharashtra
+CEREAL CROPS,rice,(IET 20980),Maharashtra
+CEREAL CROPS,rice,Karjat â€“ 184,Maharashtra
+CEREAL CROPS,rice,Ratnagiri-24(RTN-24),Maharashtra
+CEREAL CROPS,rice,(IET-19812),Maharashtra
+CEREAL CROPS,rice,VAMSADHARA (RGL-11414),Andhra Pradesh 
+CEREAL CROPS,rice,Akshaya,Andhra Pradesh 
+CEREAL CROPS,rice,JGL 11470 (Jagtial Mahsuri),Andhra Pradesh 
+CEREAL CROPS,rice,JGL 3855 (Karimnagar Samba),Andhra Pradesh 
+CEREAL CROPS,rice,Bhavapuri Sannalu,Andhra Pradesh 
+CEREAL CROPS,rice,SUGANDHA SAMBA (RNR-2465),Andhra Pradesh 
+CEREAL CROPS,rice,Luna Sampad (IET 19470),Orissa
+CEREAL CROPS,rice,REETA (IET 19969),Orissa
+CEREAL CROPS,rice,MANDAKINI (OR 2077-4)(IET 17847),Orissa
+CEREAL CROPS,rice,Nua Chinikamini (IET 18394)(CR 2580),Orissa
+CEREAL CROPS,rice,Phalguni (IET 18720) (CRAC 2224-1041),Orissa
+CEREAL CROPS,rice,Luna Suvarna (IET 18697),Orissa
+CEREAL CROPS,rice,MRUNALINI (OR 1898-18) (IET 18649),Orissa
+CEREAL CROPS,rice,TEJASWINI (OR 1912-22) (IET 20005),Orissa
+CEREAL CROPS,wheat,Raj 4079,Rajasthan 
+CEREAL CROPS,wheat,CCNNRV01 (Raj Molya Rodhak-1),Rajasthan 
+CEREAL CROPS,maize,KMH-22168,Maharashtra
+CEREAL CROPS,pearl millet,RHRBH-9808,Maharashtra
+CEREAL CROPS,barley,HBL 391(Gokul),Himachal Pradesh
+CEREAL CROPS,barnyard millet,CO(KV)2,Tamil Nadu
+CEREAL CROPS,sorghum,Phule Anuradha (RSV 458),Maharashtra
+CEREAL CROPS,sorghum,Pratap Chari 1080,Rajasthan 
+OIL SEEDS,sesame,TMV(Sv)7,Tamil Nadu
+OIL SEEDS,niger,Phule Karala(IGPN 2004-1),Maharashtra
+OIL SEEDS,sunflower,PSH 569,Punjab
+OIL SEEDS,soybean,MAUS 158,Maharashtra
+OIL SEEDS,soybean,RKS-24,Rajasthan 
+OIL SEEDS,indian mustard/yellow sarson,RH 0119,Haryana
+OIL SEEDS,indian mustard/yellow sarson,Chhattisgarh Sarson,Chhattisgarh
+OIL SEEDS,groundnut,GJG-HPS-1(JSP-HPS-44),Gujarat
+OIL SEEDS,groundnut,RARS-T-1 Groundnut,Andhra Pradesh 
+OIL SEEDS,groundnut,RARS-T-2 Groundnut,Andhra Pradesh 
+OIL SEEDS,groundnut,Pratap Raj Mungphali,Rajasthan 
+OIL SEEDS,groundnut,RG 425,Rajasthan 
+OIL SEEDS,castor,K-8501(Chandra Prabha),Uttar Pradesh
+OIL SEEDS,castor,YRCH-1,Tamil Nadu
+OIL SEEDS,taramira,Vallabh  Taramira-1 (PUT 93-11),Uttar Pradesh
+OIL SEEDS,taramira,Vallabh  Taramira-2 (PUT 93-1),Uttar Pradesh
+OIL SEEDS,linseed,Bhagsu,Himachal Pradesh
+OIL SEEDS,babchi,Pratap Babchi-1,Rajasthan 
+PULSE CROPS,chickpea,Gujarat Junagadh Gram-3,Gujarat
+PULSE CROPS,chickpea,(GJG 0207),Gujarat
+PULSE CROPS,chickpea,Kripa,Maharashtra
+PULSE CROPS,chickpea,GPF 2,Himachal Pradesh
+PULSE CROPS,chickpea,RSG-974 (ABHILASHA),Rajasthan 
+PULSE CROPS,cowpea,Hissar Cowpea-46,Haryana
+PULSE CROPS,cowpea,(HC 98-46),Haryana
+PULSE CROPS,cowpea,C 519(Himachal Lobiya 11),Himachal Pradesh
+PULSE CROPS,cowpea,Hidrudaya,Kerala
+PULSE CROPS,urdbean,Mash 114,Punjab
+PULSE CROPS,black gram,UPU 00-31(Himachal Mash 1),Himachal Pradesh
+PULSE CROPS,mungbean/green gram,VBN(Gg) 3,Tamil Nadu
+PULSE CROPS,mungbean/green gram,PKV GREEN GOLD,Maharashtra
+PULSE CROPS,pigeonpea/red gram,Rajeevlochan,Chhattisgarh
+PULSE CROPS,indian bean,Gujarat Wal-2,Gujarat
+SUGAR CROP,sugarcane,CoC(SC)24,Tamil Nadu
+SUGAR CROP,sugarcane,Co 92005,Maharashtra
+FORAGE CROPS,cluster bean,HG 870,Haryana
+FORAGE CROPS,cluster bean,GUAR KUNJAL (RGC- 1033),Rajasthan 
+FORAGE CROPS,marvel grass,Gujarat Anand Marvel Grass-2,Gujarat
+FIBRE CROPS ,cotton,LH 2076,Punjab
+FIBRE CROPS ,cotton,Phule-688(RHC-688),Maharashtra
+FIBRE CROPS ,cotton,SVPR 4,Tamil Nadu
+FIBRE CROPS ,cotton,HD 432,Haryana
+FIBRE CROPS ,cotton,H 1236,Haryana
+FIBRE CROPS ,cotton,H 1098 â€“ improved,Haryana
